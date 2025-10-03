@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ew1f+KhVgcV/Q7gVcaeNOstzifhcehhHlCy0QrjCUeU=",
+  "Source": "ai-chat-api",
+  "BasePath": "_content/ai-chat-api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
